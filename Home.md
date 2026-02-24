@@ -2,4 +2,4 @@
 Hola :) 
 
 ### Para mayor información 
-Escribe aquí
+[Escribame aquí](Contact)
